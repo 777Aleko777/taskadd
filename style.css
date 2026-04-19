@@ -1,0 +1,59 @@
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-top: 50px;
+}
+.conteiner{
+    width: 400px;
+    height: auto;
+    background-color: green;
+    border-radius: 10px;
+    padding: 10px;
+}
+.conteiner ul li {
+    list-style-type: none;
+    margin-bottom: 15px;
+
+}
+.inp1{
+    border-radius: 5px;
+    border: none;
+    width: 180px;
+    height: 30px;
+    background-color: rgb(156, 151, 151);
+    color: white;
+    font-weight: bolder;
+}
+.btn1, .btn2, .btn3{
+    width: 50px;
+    height: 30px;
+    border: none;
+    border-radius: 10px;
+}
+.btn1, .btn2, .btn3 :hover{
+    cursor: pointer;
+
+}
+.btn1{
+    background-color: aqua;
+}
+.btn1:hover{
+    background-color: blue;
+    color: white;
+}
+.btn2{
+    background-color: orange;
+}
+.btn2:hover{
+    background-color: darkorange;
+    color: white;
+}
+.btn3{
+    background-color: white;
+}
+.btn3:hover{
+    cursor: pointer;
+    background-color: darkred;
+    color: white;
+}
